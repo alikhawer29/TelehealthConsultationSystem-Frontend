@@ -1,0 +1,40 @@
+.details-wrapper{
+    max-width: 700px;
+}
+
+/* Speciality Details Responsive Styles */
+.speciality-details-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.speciality-details-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.speciality-details-sidebar {
+    flex: 0 0 auto;
+    min-width: 200px;
+}
+
+.speciality-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    width: 450px;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .speciality-details-container {
+        flex-direction: column-reverse;
+    }
+
+    .speciality-details-sidebar {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+}

@@ -1,0 +1,75 @@
+@import 'slick-carousel/slick/slick.css';
+@import 'slick-carousel/slick/slick-theme.css';
+
+.user-details-slider{
+  max-width: 400px;
+}
+  .thumbnail-img{
+    position: relative;
+    border-radius: 10px;
+    padding: 0 5px !important;
+  }
+  .thumbnail-img img{
+    width: 100% !important;
+    aspect-ratio: 1/1.15;
+    border-radius: 10px;
+    padding: 0 !important;
+    object-fit: cover;
+    object-position: center;
+  }
+  .product-detail-img img{
+    width: 100%;
+    aspect-ratio: 1/1.15;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+.product-detail-img{
+    position: relative;
+    border-radius: 10px;
+    padding: 0 5px;
+}
+.product-slider-buttons button{
+  background: #1EF573;
+  border: 1px solid #1EF573;
+  color: #040F00;
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: ease-in-out .2s;
+  font-weight: 700;
+}
+.product-slider-buttons button:hover{
+  background: white;
+  color: #1EF573;
+}
+.product-next-btn{
+  position: absolute;
+  top: 39%;
+  transform: translateY(-50%);
+  z-index: 1;
+  right: 30px;
+}
+.product-prev-btn{
+  position: absolute;
+  top: 39%;
+  transform: translateY(-50%);
+  z-index: 1;
+  left: 30px;
+}
+@media screen and (max-width: 1399.5px) {
+  .user-details-slider{
+    max-width: 300px;
+  }
+}
+@media screen and (max-width: 991.5px) {
+  .user-details-card{
+    width: 100%;
+  }
+  .user-details-slider{
+    max-width: 100%;
+  }
+}

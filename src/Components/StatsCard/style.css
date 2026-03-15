@@ -1,0 +1,16 @@
+.statsCard {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+}
+.statsImg img {
+    width: 70px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 0.5rem;
+}
+@media screen and (max-width: 767px) {
+    .statsCard {
+        padding: 15px 0px;
+    }
+}

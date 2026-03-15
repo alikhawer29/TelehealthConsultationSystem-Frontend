@@ -1,0 +1,140 @@
+.preparing {
+    background: #F2F2F2;
+    display: block;
+    border: 1px solid #C0C3C9;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-size: 16px;
+    color: #999999;
+    font-weight: normal;
+}
+.orderDeBox {
+    border: 2px solid rgb(254 49 86 / 27%);
+    background: #FFEBEB;
+    text-align: center;
+    padding: 30px;
+    border-radius: 3px;
+}
+.borderBox {
+    border: 1px solid rgb(254 49 86 / 26%);
+    border-radius: 5px;
+    padding: 10px 10px;
+}
+
+.PhoneInputInput {
+    border: none;
+    background-color: transparent !important;
+    box-shadow: none;
+    outline: none !important;
+}
+
+.profileImage {
+    display: inline-block;
+    position: relative;
+}
+
+.imageUploadButton {
+    font-size: 14px;
+    background: var(--primaryColor);
+    color: #fff;
+    border-radius: 99px;
+    width: 30px;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: -5px;
+    right: -5px;
+    cursor: pointer;
+}
+.btnCP{
+    background: transparent;
+    border: 0;
+    text-decoration: underline;
+    color: #333333;    
+}
+.authBox button.eyeButton{
+    color: var(--grayColor);
+}
+.PhoneInputInput {
+    border: none;
+    background-color: transparent !important;
+    box-shadow: none;
+    outline: none !important;
+}
+.licenseImage img{
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    outline-offset: 4px;    
+}
+
+
+
+
+
+
+
+
+
+.nav-tabs.tabsOrders {
+    margin: 0;
+    border: 0;
+    gap: 1rem;
+}
+.nav-tabs.tabsOrders li {
+    flex: unset !important;
+    width: auto;
+}
+
+.nav-tabs.tabsOrders li button {
+    background: #FFE1A7;
+    font-size: 14px;
+    color: #D68D00;
+    border-radius: 5px;
+    padding: 10px 40px;
+}
+.nav-tabs.tabsOrders li button.active{
+    background: #F1B84B;
+    color: #fff;
+}
+button {}
+
+.pdf-preview, .file-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f8f9fa;
+}
+
+.file-icon {
+  font-size: 48px;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1200px) and (min-width: 768px) {
+}
+
+@media screen and (max-width: 767px) {
+
+}
+
+
+
+

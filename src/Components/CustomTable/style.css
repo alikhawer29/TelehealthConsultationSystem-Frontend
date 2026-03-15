@@ -1,0 +1,97 @@
+.customTable {
+    /* overflow-x: auto; */
+    position: relative;
+}
+
+.customTable table {
+    font-size: 14px;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    white-space: nowrap;
+    padding: 0px 0.5rem;
+    width: 100%;
+}
+
+.customTable table tbody tr td {
+    border-top: 1.5px solid rgba(176, 154, 112, 0.25);
+    border-bottom: 1.5px solid rgba(176, 154, 112, 0.25);
+}
+.customTable table tbody tr td:first-child {
+    border-left: 1.5px solid rgba(176, 154, 112, 0.25);
+    border-radius: 5px 0 0 5px;
+}
+.customTable table tbody tr td:last-child {
+    border-right: 1.5px solid rgba(176, 154, 112, 0.25);
+    border-radius: 0 5px 5px 0;
+}
+
+.customTable table th,
+.customTable table td {
+    padding: 0.8rem 1rem;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.customTable table th {
+    /* text-transform: uppercase; */
+    font-weight: 600;
+}
+
+.customTable .thumbnail {
+    width: 25px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 99px;
+    margin-right: 0.5rem;
+}
+
+
+
+.tableDropdownMenu {
+    padding: 0;
+    border-radius: 0.3rem;
+    min-width: auto;
+    text-align: left;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+}
+
+.tableAction {
+    font-size: 15px;
+    font-weight: 600;
+    display: block;
+    text-align: left;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    color: #333;
+    background: #fff0;
+    border: none;
+    outline: none;
+    width: 100%;
+    transition: 0.3s linear;
+}
+
+.tableAction:hover {
+    background: var(--primaryColor);
+    color: #fff;
+}
+
+.tableActionIcon {
+    font-size: 15px;
+    margin-right: 0.5rem;
+    width: 1rem;
+}
+
+.loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}

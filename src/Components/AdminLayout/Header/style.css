@@ -1,0 +1,209 @@
+.customHeader {
+  background-color: var(--whiteColor);
+  position: fixed !important;
+  width: 100%;
+  z-index: 5;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 0px 10px !important;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 6%);
+  height: 6rem;
+}
+
+.customCollapse .navbar-nav {
+  align-items: center;
+}
+
+.toggleButton {
+  display: flex !important;
+  align-items: center;
+}
+
+/*----- Logo Start -----*/
+
+.siteLogo {
+  width: 200px;
+  text-align: center;
+  outline: none;
+}
+
+.siteLogo img {
+  width: 100%;
+  max-width: 100%;
+}
+
+/*----- Logo End-----*/
+
+/*----- Notifcation Start-----*/
+.bellIcon {
+  font-size: 20px;
+}
+
+.notiMenu {
+  width: 320px;
+  background: #f5f5f5;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 28%) !important;
+}
+
+.notificationsBody {
+  height: 190px;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+
+.notificationsBody::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.notificationsBody::-webkit-scrollbar-track-piece {
+  background-color: #ccc;
+}
+
+.notificationsBody::-webkit-scrollbar-thumb {
+  background-color: var(--primaryColor);
+}
+
+.singleNoti {
+  display: flex;
+  align-items: start;
+  gap: 1rem;
+  text-decoration: none;
+  background: #f5f5f5;
+  padding: 0.5rem 0.5rem;
+  transition: 0.3s linear;
+  color: unset;
+}
+
+.notificationsBody .singleNoti:hover {
+  background: var(--primaryColor) !important;
+  color: var(--whiteColor);
+}
+
+.notificationsBody .singleNoti:hover .notiText {
+  color: var(--whiteColor);
+}
+
+.notificationsBody .singleNoti:hover .notiDateTime {
+  color: var(--whiteColor);
+}
+
+.singleNotiIcon {
+  flex-shrink: 0;
+  transition: 0.3s linear;
+}
+
+.notiIcon {
+  font-size: 18px;
+  color: var(--whiteColor);
+  /* transform: rotate(25deg); */
+  background-color: var(--primaryColor);
+  padding: 7px;
+  border-radius: 7px;
+  transition: 0.3s linear;
+}
+
+.singleNotiContent {
+  flex-grow: 0;
+}
+.notiHeading {
+  font-size: 14px;
+  margin: 0;
+  font-weight: 600;
+}
+.notiText {
+  font-size: 12px;
+  color: #333;
+  margin-bottom: 0rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  transition: 0.3s linear;
+}
+
+.notiDateTime {
+  font-size: 13px;
+  margin: 0;
+  color: var(--greyColor);
+  transition: 0.3s linear;
+}
+
+.notiFooter {
+  font-size: 15px;
+  font-weight: 600;
+  background: #f5f5f5;
+  border-top: 1px solid #ccc;
+  text-align: center;
+  padding: 0.5rem 0.5rem;
+}
+.notiFooter a {
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 22px;
+  text-align: right;
+  text-decoration-line: none;
+  text-transform: capitalize;
+  color: var(--primaryColor);
+}
+
+/*----- Notifcation End-----*/
+
+.userImage img {
+  width: 40px;
+  max-width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+.userMenu {
+  background: #f5f5f5 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 28%) !important;
+  overflow: hidden;
+}
+
+.userMenuItem {
+  font-size: 15px;
+  text-decoration: none;
+  color: #333;
+  display: block;
+  background: #f5f5f5;
+  padding: 0.5rem 0.5rem;
+  transition: 0.3s linear;
+  border-bottom: 1px solid #ccc;
+}
+
+.userMenuItem:hover {
+  color: var(--primaryColor);
+}
+
+@media screen and (max-width: 767px) {
+  .customCollapse {
+    background: black;
+    position: absolute;
+    top: 6rem;
+    left: 0;
+    width: 100%;
+    box-shadow: 0px 2px 3px rgb(0 0 0 / 10%);
+  }
+
+  .customCollapse .navbar-nav {
+    flex-direction: row;
+    justify-content: end;
+  }
+
+  .customCollapse .navbar-nav .dropdown-menu {
+    position: absolute;
+  }
+}

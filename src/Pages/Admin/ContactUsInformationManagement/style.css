@@ -1,0 +1,46 @@
+.add-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--primaryColor);
+    border: 1px solid var(--primaryColor);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+    background-color: white;
+    border: 1px solid var(--primaryColor);
+    color: var(--primaryColor);
+}
+
+.remove-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FF0000;
+    border: 1px solid #FF0000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+    background-color: white;
+    border: 1px solid #FF0000;
+    color: #FF0000;
+}
+
+.PhoneInputInput {
+    border: none;
+    background-color: transparent !important;
+    box-shadow: none;
+    outline: none !important;
+}

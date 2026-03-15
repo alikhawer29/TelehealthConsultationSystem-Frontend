@@ -1,0 +1,49 @@
+.notificationSelect {
+    display: block;
+    background: #F1EEEE;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #141414;
+    resize: none;
+    outline: none;
+    margin-bottom: 0.2rem;
+}
+
+.notificationWrapper{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.notificationWrapper.unread {
+    background-color: #DDF2F1;
+    border: 1px solid #B5DEDC;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.notificationImageIcon {
+    background-color: var(--primaryColor);
+    color: var(--whiteColor);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notificationHeading {
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: var(--blackColor);
+}
+
+.notificationText {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: var(--greyColor);
+}

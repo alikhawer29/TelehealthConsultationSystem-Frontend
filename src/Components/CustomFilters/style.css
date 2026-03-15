@@ -1,0 +1,73 @@
+
+.tableFilters {
+    margin: 1rem 0;
+    font-size: 15px;
+}
+.entries-input{
+    width: 70px !important;
+    height: 33px;
+    padding: 0 10px !important;
+}
+.filterWrapper {
+    margin-bottom: 0.5rem;
+    position: relative;
+}
+
+.filterLabel {
+    color: #333;
+    margin-bottom: 0.2rem;
+    white-space: nowrap;
+}
+
+.filterInput {
+    display: block;
+    background: #F1EEEE;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #141414;
+    resize: none;
+    outline: none;
+    margin-bottom: 0.2rem;
+}
+
+.searchWrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.searchButton {
+    font-size: 14px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    color: #666;
+    width: 30px;
+    height: 100%;
+}
+
+.searchInput {
+    padding-right: 30px;
+}
+
+.btn_filter {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background: var(--primaryColor) !important;
+    border-color: var(--primaryColor) !important;
+}
+.btn_filter::after{
+    display: none !important;
+}
+.btn_filter:hover {
+    background: transparent !important;
+    color: var(--primaryColor) !important;
+}
+.filter-dropdown .dropdown-menu{
+    min-width: 280px;
+    padding: 20px;
+    border: 0;
+    box-shadow: 0 3px 10px rgb(0, 0, 0, .16);
+}

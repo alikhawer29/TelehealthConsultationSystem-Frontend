@@ -1,0 +1,134 @@
+.slotCard {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  background: #FFF;
+  box-shadow: 0px 4px 34px 0px rgba(0, 0, 0, 0.08);
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.slotCardHeader {
+  display: flex;
+  font-size: 16px;
+  font-weight: 600;
+  gap: 0;
+  padding: 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.slotCardHeader h6 {
+  color: var(--blackColor);
+  font-family: "'Abhaya Libre'";
+  font-size: 20px;
+  font-weight: 800;
+  line-height: normal;
+  margin: 0;
+  padding: 15px 15px;
+  border-left: 1px solid #e5e5e5;
+  width: 30%;
+}
+
+.slotCardHeader h6:first-child {
+  border: 0;
+}
+
+.slotCardHeading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 8px;
+}
+
+.slotTimeHeading {
+  flex-grow: 1;
+  text-align: center;
+}
+
+.slotCardBody {
+  display: flex;
+  flex-direction: column;
+}
+
+.slotRow {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.slotRow h6 {
+  padding: 15px 15px;
+  border-left: 1px solid #e5e5e5;
+  margin: 0;
+  width: 30%;
+}
+
+.slotRow h6:first-child {
+  border-left: 0;
+}
+
+.slotRow:last-child {
+  border-bottom: none;
+}
+
+.slotRow h6 p {
+  margin: 0;
+}
+
+.slotStatus.booked {
+  color: #ff9800;
+  /* Yellow for booked */
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+.slotStatus.free {
+  color: #4caf50;
+  /* Green for free */
+}
+
+.slotTimeLabel {
+  color: #666;
+}
+
+.slotTime {
+  color: #666;
+  font-size: 14px;
+}
+
+/* 
+.slotRow h6 p {
+    margin: 0;
+} */
+
+.slotRow h6 p.slotTimeLabel {
+  color: #000;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+  margin: 0 0 5px 0;
+}
+
+.slotRow h6 p.slotTime {
+  color: rgba(0, 0, 0, 0.41);
+  font-size: 16px;
+  /* font-weight: 300; */
+  line-height: normal;
+  display: flex;
+  justify-content: space-between;
+}
+
+.slotRow h6.slotLT {
+  padding: 10px 15px;
+  width: 70%;
+}
+
+.slotCardHeader h6.date {
+  width: 70%;
+  text-align: center;
+}

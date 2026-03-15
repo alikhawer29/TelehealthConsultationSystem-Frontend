@@ -1,0 +1,338 @@
+/*----- General Css Start -----*/
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --seconderyColor: #084c4d;
+  --primaryColor: #084c4d;
+  --grayColor: #999999;
+  --greyColor: #6b6b6b;
+  --redColor: #ff0000;
+  --greenColor: #00830d;
+  --darkGreen: #2c8109;
+  --yellowColor: #e5bb45;
+  --whiteColor: #fff;
+  --blackColor: #000;
+  --lightPrimaryColor: #4c8e8c;
+  --lightWhiteColor: #f0f0f0;
+  --blueColor: #4fe1f5;
+}
+.primary-color{
+  color: var(--primaryColor) !important;
+}
+
+
+
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+a {
+  transition: ease-in-out 0.2s;
+}
+a:hover {
+  color: var(--primaryColor) !important;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+.semi-bold {
+  font-weight: 600;
+}
+.whiteColor {
+  color: var(--whiteColor) !important;
+}
+
+.primaryColor {
+  color: var(--primaryColor) !important;
+}
+
+.secondaryColor {
+  color: var(--seconderyColor) !important;
+}
+
+.darkGreen {
+  color: var(--darkGreen) !important;
+}
+
+.grayColor {
+  color: var(--grayColor) !important;
+}
+.greyColor {
+  color: var(--greyColor) !important;
+}
+.cap {
+  text-transform: capitalize;
+}
+
+.blackColor {
+  color: var(--blackColor);
+}
+
+.greenColor {
+  color: var(--greenColor) !important;
+}
+
+.greenBG {
+  background-color: var(--greenColor) !important;
+}
+
+.redColor {
+  color: var(--redColor) !important;
+}
+
+.redBG {
+  background-color: var(--redColor) !important;
+}
+
+.yellowColor {
+  color: var(--yellowColor) !important;
+}
+
+.primaryBg {
+  background: var(--primaryColor) !important;
+}
+
+.grayBg {
+  background: var(--grayColor) !important;
+}
+
+.greenBg {
+  background: var(--greenColor) !important;
+}
+
+.redBg {
+  background: var(--redColor) !important;
+}
+
+.yellowBg {
+  background: var(--yellowColor) !important;
+}
+
+.blueBg {
+  background: var(--blueColor) !important;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+.notButton {
+  border: none;
+  background: none;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.classicToggle::after {
+  display: none;
+}
+
+.customPadding {
+  padding: 100px;
+}
+
+.mainInput {
+    /* appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none; */
+    width: 100%;
+    padding: 12px 15px;
+    resize: none;
+    outline: none;
+    height: auto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    background: transparent;
+    border: 1.5px solid rgba(176, 154, 112, 0.25);
+    color: #333333;
+    border-radius: 8px;
+}
+.mainInput::placeholder{
+    color: #999999;
+}
+
+/*----- General Css End -----*/
+
+/*----- Modal Css Start -----*/
+
+.closeButton {
+  font-size: 16px;
+  color: var(--whiteColor);
+  background: var(--primaryColor);
+  width: 30px;
+  height: 30px;
+  border-radius: 99px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  outline: none;
+  margin: 0.5rem;
+  margin-left: auto;
+}
+
+.modalImage {
+  /* width: 120px; */
+  margin-bottom: 1rem;
+}
+
+.modalContent {
+  margin: 1rem 0;
+}
+
+.modalHeading {
+  margin-bottom: 2rem;
+  font-weight: 400;
+  font-size: 18px;
+  text-transform: capitalize;
+  color: var(--blackColor);
+}
+
+/*----- Modal Css End -----*/
+
+.dashCard {
+  background: var(--whiteColor);
+  border-radius: 0.5rem;
+  padding: 2rem 2rem;
+}
+
+.mainTitle {
+  font-weight: 700;
+  font-size: 25px;
+  color: #000000;
+}
+
+.profileImage img {
+  width: 120px;
+  aspect-ratio: 2/2;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 99px;
+  outline-offset: 4px;
+}
+
+.statusBadge {
+  font-size: 15px;
+  color: var(--whiteColor);
+  padding: 0.4rem 0.8rem;
+  position: relative;
+  left: 11px;
+  border: 0;
+  border-radius: 5px;
+}
+
+.statusBadgeActive {
+  background: #caffc8;
+  color: #00ff4c;
+}
+
+.statusBadgeInactive {
+  background: #ff00003d;
+  color: var(--redColor);
+}
+
+.secondaryLabel {
+  margin-bottom: 0.2rem;
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: unset;
+  color: var(--blackColor);
+}
+
+.secondaryText {
+  margin-bottom: 0.2rem;
+  font-weight: normal;
+  font-size: 16px;
+  text-transform: unset;
+  color: var(--blackColor);
+}
+
+.secondaryLabelAD {
+  font-weight: 500;
+  font-size: 16px;
+  text-transform: capitalize;
+
+  color: #a2a2a2;
+}
+
+.secondaryTextAD {
+  font-weight: 700;
+  font-size: 18px;
+  text-transform: capitalize;
+  color: #333333;
+}
+
+.site-btn {
+  background: var(--seconderyColor);
+  color: var(--whiteColor) !important;
+  padding: 13px 30px;
+  text-decoration: none;
+  border-radius: 6px;
+  letter-spacing: 1px;
+  border: 1px solid var(--seconderyColor);
+  font-size: 16px;
+  font-weight: 500;
+  transition: ease-in-out 0.2s;
+}
+
+.site-btn:hover {
+  border: 1px solid var(--primaryColor);
+  color: var(--primaryColor) !important;
+  background: transparent;
+}
+
+.site-btn:disabled {
+  background: var(--lightPrimaryColor);
+  color: var(--lightWhiteColor);
+  border: 1px solid var(--lightPrimaryColor);
+}
+
+.location-container {
+  display: flex;
+  align-items: center;
+  /* Vertically center the text and icon */
+  gap: 8px;
+  /* Space between text and icon */
+  flex-wrap: nowrap;
+  /* Prevent wrapping */
+}
+
+.location-icon {
+  cursor: pointer;
+  color: orangered;
+  font-size: 20px;
+}
+.dropdown-menu a:hover {
+  background: var(--primaryColor) !important;
+  color: var(--whiteColor) !important;
+}
+@media screen and (max-width: 575px) {
+  .dashCard {
+    padding: 2rem 1rem;
+  }
+}
+
+.fallbackSpinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+}
+.fallbackSpinner .spinner-border {
+  border-color: #084c4d;
+  border-right-color: #fff0;
+  width: 180px;
+  height: 180px;
+  margin: 20px;
+}

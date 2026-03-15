@@ -1,0 +1,198 @@
+.meeting-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 16px;
+    background: #f0f2f5;
+    border-radius: 8px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    height: calc(100vh - 200px);
+    margin-bottom: 16px;
+}
+
+.video-panel {
+    position: relative;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.video-panel h4 {
+    color: white;
+    padding: 8px;
+    margin: 0;
+    background: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.local-video {
+    grid-column: 1;
+    height: 100%;
+}
+
+.remote-video {
+    grid-column: 2;
+    height: 100%;
+}
+
+.video-element {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #000;
+}
+
+.video-off {
+    background: #333;
+}
+
+/* .video-off-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 16px;
+} */
+
+.meeting-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.video-off-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 16px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.meeting-controls {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 16px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.error-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 24px;
+    text-align: center;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.audio-only-panel {
+    grid-column: 1 / span 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f0f2f5;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.audio-indicator {
+    margin: 20px 0;
+    padding: 20px;
+    background: #1890ff;
+    color: white;
+    border-radius: 50%;
+}
+
+/* Adjust video grid for voice-only calls */
+.video-grid.voice-call {
+    grid-template-columns: 1fr;
+}
+
+.participant-panel {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 300px;
+    max-height: 70vh;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.participant-lists {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.waiting-room,
+.active-participants {
+    background: #f9f9f9;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.waiting-room h4,
+.active-participants h4 {
+    margin-bottom: 12px;
+    color: #1890ff;
+}
+
+.ant-list-item {
+    padding: 8px 0 !important;
+}
+
+.participant-panel-open .video-grid {
+    margin-right: 320px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .local-video {
+        height: 200px;
+    }
+
+    .remote-video {
+        height: calc(100vh - 350px);
+    }
+
+    .meeting-controls {
+        flex-wrap: wrap;
+    }
+
+    .audio-only-panel {
+        height: calc(100vh - 350px);
+    }
+}

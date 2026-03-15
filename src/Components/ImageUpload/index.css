@@ -1,0 +1,58 @@
+.BannerBoxMainImg {
+    border: 1.5px solid rgba(176, 154, 112, 0.25);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.preview-img{
+    width: 100%;
+    max-width: 300px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+.pdf-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.pdf-preview p {
+  font-size: 14px;
+  color: #666;
+  word-break: break-word;
+  max-width: 200px;
+}
+
+.preview-img.uploaded {
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+}
+
+.BannerBoxMainImg {
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.BannerBoxMainImg:hover {
+  border-color: #999;
+}
+
+.BannerBoxMainImg.uploadIcon {
+  background-color: #f8f9fa;
+}

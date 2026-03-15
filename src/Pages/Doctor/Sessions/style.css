@@ -1,0 +1,61 @@
+.site-tabs{
+    display: inline-flex;
+    border: 0;
+    gap: 10px;
+}
+.site-tabs .nav-link{
+    border-radius: 10px !important;
+    border: 1px solid transparent !important;
+    color: var(--primaryColor) !important;
+}
+.site-tabs .nav-link:hover,
+.site-tabs .nav-link.active{
+    border: 1px solid var(--primaryColor) !important;
+    background: var(--primaryColor) !important;
+    color: #fff !important;
+}
+.stars-rating{
+    width: 100px;
+}
+.progress{
+    height: 10px;
+    background: #D9D9D9;
+}
+.progress-bar{
+    background: #FFCE50;
+}
+
+.userInfo {}
+
+.userInfo img {
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+}
+.chatMessages {
+    padding: 20px;
+    border: 1px solid #00000024;
+    border-radius: 5px;
+}
+.chatMessages .message .bubble {
+    background: #084c4d27;
+    padding: 15px;
+    margin: 0 0 20px 0;
+    border-radius: 10px;
+}
+
+.chatMessages .message.right {
+    justify-content: end;
+        margin-bottom: 15px;
+}
+
+.chatMessages .message.right .bubble {
+    background: #00000015;
+}
+
+span.time {
+    font-size: 14px;
+}
+.bubble p{
+    margin: 5px 0 0 0;
+}
